@@ -156,6 +156,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/lz4-4.4.5-py314h5c3a8f0_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/lz4-c-1.11.1-hee9eb32_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/markupsafe-3.0.4-py314h93e9acf_5.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/meteorjson-3.13.0-py314h6c1ebe3_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/msgpack-python-1.2.4-py314h5383ef5_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ndindex-1.10.1-py314hc75f4c6_2.conda
@@ -367,8 +368,8 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/textual-8.2.8-pyhcf101f3_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/textual-plotext-1.0.1-pyhd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-base-0.2.23-pyhd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-client-0.2.23-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-base-0.2.24-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-client-0.2.24-pyhd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/toml-0.10.2-pyhcf101f3_3.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -2709,6 +2710,20 @@ packages:
   run_exports: {}
   size: 29195
   timestamp: 1794823807688
+- conda: https://conda.anaconda.org/conda-forge/linux-64/meteorjson-3.13.0-py314h6c1ebe3_2.conda
+  sha256: 7d42b2183ae14541e3a72360ec52891857473c454e4298773aa410f7256408cc
+  md5: 638bd80ccacdc5811e81a42b2edb5473
+  depends:
+  - python
+  - libgcc >=15
+  - __glibc >=2.17,<3.0.a0
+  - python_abi 3.14.* *_cp314
+  constrains:
+  - __glibc >=2.17
+  license: MPL-2.0 AND (Apache-2.0 OR MIT)
+  run_exports: {}
+  size: 330070
+  timestamp: 1797246441102
 - conda: https://conda.anaconda.org/conda-forge/linux-64/msgpack-python-1.2.4-py314h5383ef5_1.conda
   sha256: 5b32ee49cadd4b89944e0246d8b705417cabf3a6623ac0258a8b082913b4b05e
   md5: 44415ba474cc88597a9dd721b9d05392
@@ -5649,9 +5664,9 @@ packages:
   run_exports: {}
   size: 37101
   timestamp: 1794307004320
-- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-base-0.2.23-pyhd8ed1ab_0.conda
-  sha256: 8dcbfb3efd31a7064f4f91d884022f1d65ef63c089a5e6af34e3629a117cfe9a
-  md5: 3f5ac5cb7cca4718ca0ce9be207f26c2
+- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-base-0.2.24-pyhd8ed1ab_1.conda
+  sha256: 2aab0da9817b1023e760eadc261eb371e3ddcb6c213f5c17f5eb9afa859bc422
+  md5: a4c484d6bbfdac1d532b1f78e67a2c26
   depends:
   - appdirs
   - awkward
@@ -5662,10 +5677,10 @@ packages:
   - jsonpatch
   - jsonschema
   - lz4
+  - meteorjson
   - msgpack-python >=1.0.0
   - ndindex
   - numpy
-  - orjson
   - pandas
   - pyarrow
   - pydantic-settings >=2,<2.12.0
@@ -5681,11 +5696,11 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   run_exports: {}
-  size: 1600982
-  timestamp: 1795608978068
-- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-client-0.2.23-pyhd8ed1ab_0.conda
-  sha256: b4158abc97ade26e588ffd348ed0ddae649303b0d7beb52970c5f28d22ba5fb2
-  md5: 7c4cc381e0c5baaa53960f9444494d60
+  size: 1602358
+  timestamp: 1797363002114
+- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-client-0.2.24-pyhd8ed1ab_1.conda
+  sha256: b08a0efce30304417f22a796e77078284fb7e9ef1a521e94b240a0c210276597
+  md5: d88f20fd0af34ef2dd86c5bda7ae60df
   depends:
   - entrypoints
   - platformdirs
@@ -5693,13 +5708,13 @@ packages:
   - python >=3.11
   - rich
   - stamina
-  - tiled-base 0.2.23 pyhd8ed1ab_0
+  - tiled-base 0.2.24 pyhd8ed1ab_1
   - websockets
   license: BSD-3-Clause
   license_family: BSD
   run_exports: {}
-  size: 8609
-  timestamp: 1795608981371
+  size: 8588
+  timestamp: 1797363006601
 - conda: https://conda.anaconda.org/conda-forge/noarch/toml-0.10.2-pyhcf101f3_3.conda
   sha256: fd30e43699cb22ab32ff3134d3acf12d6010b5bbaa63293c37076b50009b91f8
   md5: d0fc809fa4c4d85e959ce4ab6e1de800
